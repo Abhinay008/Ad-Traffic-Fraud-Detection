@@ -45,4 +45,4 @@ The final dashboard tells this story. The top chart shows that high volume is no
 
 ## 7. Business Recommendation
 
-Based on this finding, I recommended that our engineering team stop flagging traffic based on simple request volume. The correct, actionable solution is to implement a new detection rule that flags any app showing the **"High Request Volume + Low UA Diversity"** pattern. This will save the company money by not paying for this fraudulent traffic.
+Based on this finding, I recommended that the engineering team stop flagging traffic based on simple request volume. The correct, actionable solution is to implement a new detection rule that flags any app showing the **"High Request Volume + Low UA Diversity"** pattern. This will save the company money by not paying for this fraudulent traffic.
