@@ -1,0 +1,3 @@
+# Ignore excel temporary files
+~.xlsx
+~.xlx
